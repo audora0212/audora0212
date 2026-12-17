@@ -15,8 +15,6 @@
 
 - 📱 [GatherIt](https://github.com/audora0212/gatherit-backend-public) 기획, 개발 및 운영 (2026.04 ~ )
 
-- 💼 현대자동차그룹 소프티어 부트캠프 9기 웹 백엔드 (입과 예정)
-
 <br>
 
 ## 🛠 Tech Stack
