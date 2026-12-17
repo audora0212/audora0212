@@ -58,6 +58,7 @@
 
 ## 🔗 Links
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=notion&logoColor=white)](https://royal-nape-ee2.notion.site/41b3527b073c81279cb3c89c8c6d0265)
 [![GatherIt](https://img.shields.io/badge/GatherIt-3269DE?style=flat-square&logo=googlecalendar&logoColor=white)](https://www.gatherit.co.kr/)
 [![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white)](https://apps.apple.com/kr/app/gatherit/id6767410085)
 [![Google Play](https://img.shields.io/badge/Google_Play-18845D?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.audora.gatherit)
