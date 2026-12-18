@@ -9,7 +9,7 @@
 
 - 🏆 온투인 서비스 아이디어 공모전 금상 (2024.12)
 
-- 💻 GDGoC INHA [WageManager](https://github.com/audora0212/WageManager-backend) 백엔드 개발 (2025.11 ~ 2026.01) · 팀 우수상
+- 💻 GDGoC INHA [WageManager](https://github.com/audora0212/WageManager-backend) 백엔드 개발, 팀 우수상 (2025.11 ~ 2026.01)
 
 - 🏢 시모파트너스 백엔드 개발자 (2026.01 ~ 2026.06)
 
