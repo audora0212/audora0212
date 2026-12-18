@@ -17,6 +17,14 @@
 
 <br>
 
+## 📜 Certifications
+
+- 정보처리기사 (2026.12)
+- AWS Certified Developer - Associate (2025.05)
+- SQLD (2024.06)
+
+<br>
+
 ## 🛠 Tech Stack
 
 ### 🚀 Backend
